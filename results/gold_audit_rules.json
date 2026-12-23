@@ -1,0 +1,170 @@
+[
+  {
+    "filename": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3.pdf",
+    "field": "parties",
+    "old": "[]",
+    "new": null,
+    "reason": "Blank-template placeholder, not a party name. Appears twice in this list; one rule removes both."
+  },
+  {
+    "filename": "TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement.pdf",
+    "field": "parties",
+    "old": "TOM Online  limited",
+    "new": "TOM Online (BVI) Limited",
+    "reason": "Mangled party (c): missing '(BVI)', double space, lowercase 'limited'. Contract p1/p29 say 'TOM Online (BVI) Limited'."
+  },
+  {
+    "filename": "TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement.pdf",
+    "field": "parties",
+    "old": "Tel Online Limited . Skype, Online BVI and the Company",
+    "new": "Tel-Online Limited",
+    "reason": "Merged a defined-terms sentence into the name; contract party (e) is 'Tel-Online Limited' (p1, signature p29)."
+  },
+  {
+    "filename": "TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement.pdf",
+    "field": "parties",
+    "old": "Skype, Online BVI, the Company, Skype Holding and Tom Holding",
+    "new": null,
+    "reason": "List of defined short names, not a legal party name; remove duplicate/junk entry."
+  },
+  {
+    "filename": "BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT.PDF",
+    "field": "parties",
+    "old": "Mellon Investor Services LLC operating with the service name BNY Mellon Shareowner Services",
+    "new": "Mellon Investor Services LLC",
+    "reason": "Strip trailing service-name alias; contract p2 gives the legal name as 'Mellon Investor Services LLC'."
+  },
+  {
+    "filename": "LEJUHOLDINGSLTD_03_12_2014-EX-10.34-INTERNET CHANNEL COOPERATION AGREEMENT.PDF",
+    "field": "parties",
+    "old": "China Online Housing  Co., Ltd.",
+    "new": "China Online Housing Co., Ltd.",
+    "reason": "Collapse double space in company name."
+  },
+  {
+    "filename": "LEJUHOLDINGSLTD_03_12_2014-EX-10.34-INTERNET CHANNEL COOPERATION AGREEMENT.PDF",
+    "field": "parties",
+    "old": "Party A, Party B, Party C",
+    "new": null,
+    "reason": "Role placeholders, not party names; the three real companies are already listed."
+  },
+  {
+    "filename": "ZONDWINDSYSTEMPARTNERSLTDSERIES85-B_04_03_2006-EX-10-MANAGEMENT AND MAINTENANCE AGREEMENT.PDF",
+    "field": "parties",
+    "old": "Sagebrush partners",
+    "new": null,
+    "reason": "Informal group phrase ('the undersigned partners ... being all of the Sagebrush partners'), overlaps with Sagebrush; not a single legal name."
+  },
+  {
+    "filename": "BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT.PDF",
+    "field": "parties",
+    "old": "Agent",
+    "new": "The Butler Company",
+    "reason": "Role placeholder; signature page (p7) names 'The Butler Company' as the Agent."
+  },
+  {
+    "filename": "TICKETSCOMINC_06_22_1999-EX-10.22-SPONSORSHIP AGREEMENT.PDF",
+    "field": "parties",
+    "old": "Tickets.com Inc. \"Tickets\"",
+    "new": "Tickets.com, Inc.",
+    "reason": "Remove quoted nickname and restore comma from the contract legal name 'Tickets.com, Inc.' (p1)."
+  },
+  {
+    "filename": "TICKETSCOMINC_06_22_1999-EX-10.22-SPONSORSHIP AGREEMENT.PDF",
+    "field": "parties",
+    "old": "MP3.com Inc. \"MP3.com\"",
+    "new": "MP3.com, Inc.",
+    "reason": "Remove quoted nickname and restore comma from the contract legal name 'MP3.com, Inc.' (p1)."
+  },
+  {
+    "filename": "DRIVENDELIVERIES,INC_05_22_2020-EX-10.4-CONSULTING AGREEMENT.PDF",
+    "field": "parties",
+    "old": "Company and Consultant",
+    "new": null,
+    "reason": "Role placeholders, not names; real parties Driven Deliveries, Inc and TruckThat LLC are already listed."
+  },
+  {
+    "filename": "FulucaiProductionsLtd_20131223_10-Q_EX-10.9_8368347_EX-10.9_Content License Agreement.pdf",
+    "field": "parties",
+    "old": "CONVERGTV, INC.",
+    "new": "CONVERGTV, INC.",
+    "reason": "Replace non-breaking space artifact with a normal space; contract p2 says 'CONVERGTV, INC.'."
+  },
+  {
+    "filename": "BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT.PDF",
+    "field": "parties",
+    "old": "sales agent",
+    "new": null,
+    "reason": "Role placeholder; the signature page's Agent line is blank, so there is no name to substitute."
+  },
+  {
+    "filename": "MSCIINC_02_28_2008-EX-10.10-.PDF",
+    "field": "parties",
+    "old": "MS and MSCI individually as \"Party\" and collectively as the \"Parties\"",
+    "new": null,
+    "reason": "Defined-term sentence with quoted roles, not a party name; the two real parties are already listed."
+  },
+  {
+    "filename": "RandWorldwideInc_20010402_8-KA_EX-10.2_2102464_EX-10.2_Co-Branding Agreement.pdf",
+    "field": "parties",
+    "old": "Dassault Systemes  and/or certain affiliates of Dassault Systems",
+    "new": "Dassault Systemes",
+    "reason": "Use the p1 legal name; drop the 'and/or certain affiliates...' descriptor, double space, and 'Systems' typo."
+  },
+  {
+    "filename": "VAXCYTE,INC_05_22_2020-EX-10.19-SUPPLY AGREEMENT.PDF",
+    "field": "parties",
+    "old": "SutroVax and Sutro",
+    "new": null,
+    "reason": "Joins defined short names for the two real parties already listed (SutroVax, Inc. and Sutro Biopharma, Inc.)."
+  },
+  {
+    "filename": "BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT.PDF",
+    "field": "parties",
+    "old": "The Bon-Ton Stores, Inc. and its associated chapter 11 debtors inpossession",
+    "new": "The Bon-Ton Stores, Inc. and its associated chapter 11 debtors in possession",
+    "reason": "Fix missing-space typo 'inpossession' -> 'in possession'; keep the described party group from p1."
+  },
+  {
+    "filename": "BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT.PDF",
+    "field": "parties",
+    "old": "Purchaser and Merchant",
+    "new": null,
+    "reason": "Contract role labels (defined terms), not names; the real parties are already listed."
+  },
+  {
+    "filename": "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement.pdf",
+    "field": "parties",
+    "old": "CytoDyn and Vyera",
+    "new": null,
+    "reason": "Joins defined short names for the two real parties already listed (Vyera Pharmaceuticals, LLC and CytoDyn Inc.)."
+  },
+  {
+    "filename": "CybergyHoldingsInc_20140520_10-Q_EX-10.27_8605784_EX-10.27_Affiliate Agreement.pdf",
+    "field": "parties",
+    "old": "Mount Kowledge Holdings Inc.",
+    "new": "Mount Knowledge Holdings Inc.",
+    "reason": "Fix typo: PDF p1 says 'MOUNT KNOWLEDGE HOLDINGS INC.'."
+  },
+  {
+    "filename": "DRIVENDELIVERIES,INC_05_22_2020-EX-10.4-CONSULTING AGREEMENT.PDF",
+    "field": "expiration_date",
+    "old": null,
+    "new": "2019-11-01",
+    "reason": "p1 Effective Date May 1, 2019; p5 s7.1 initial term is six (6) months from the Effective Date -> 2019-11-01."
+  },
+  {
+    "filename": "FulucaiProductionsLtd_20131223_10-Q_EX-10.9_8368347_EX-10.9_Content License Agreement.pdf",
+    "field": "expiration_date",
+    "old": null,
+    "new": "2014-11-15",
+    "reason": "p1 Deal Terms checked 'Other: 2 years' Commencing November 15, 2012 (p2 Effective Date 2012-11-15) -> 2014-11-15."
+  },
+  {
+    "filename": "FulucaiProductionsLtd_20131223_10-Q_EX-10.9_8368347_EX-10.9_Content License Agreement.pdf",
+    "field": "renewal_term",
+    "old": "perpetual, 11/15/2014",
+    "new": null,
+    "reason": "Not a renewal term: the 2-year licence term ends 2014-11-15 (captured in expiration_date) and no renewal is provided; old value mixed 'perpetual' with the end date."
+  }
+]
