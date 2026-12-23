@@ -1,0 +1,7 @@
+field,TP,FP,FN,precision,recall,F1
+agreement_date,29.0,11.0,4.0,0.725,0.879,0.795
+effective_date,17.0,5.0,7.0,0.773,0.708,0.739
+expiration_date,16.0,13.0,12.0,0.552,0.571,0.561
+governing_law,39.0,3.0,4.0,0.929,0.907,0.918
+parties,93.0,15.0,29.0,0.861,0.762,0.809
+renewal_term,10.0,5.0,2.0,0.667,0.833,0.741

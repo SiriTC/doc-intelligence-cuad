@@ -1,0 +1,60 @@
+filename,field,input_mode,pred,gold
+"SPIENERGYCO,LTD_07_10_2014-EX-10-Cooperation Agreement of 50MWp Photovoltaic Grid-connected Power Generation Project in Yangqiao of~1.PDF",expiration_date,full,perpetual,
+PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3.pdf,parties,full,"['Franchisee', 'Member']","['[]', '[]']"
+HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT.PDF,parties,full,"['IMRS OPERATIONS INC. d/b/a IMRS INC.', 'Delteq Pte Ltd']","['IMRS OPERATIONS INC.', 'Delteq Pte Ltd']"
+HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT.PDF,effective_date,full,,1994-04-15
+NlsPharmaceuticsLtd_20200228_F-1_EX-10.14_12029046_EX-10.14_Development Agreement.pdf,renewal_term,selected_4,successive periods of three (3) years,
+FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement.pdf,effective_date,full,2018-03-15,2018-03-14
+"SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT.PDF",parties,failed,,"['Solar Tax Partners 1, LLC', 'Solar Power, Inc.']"
+"SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT.PDF",agreement_date,failed,,2009-12-11
+"SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT.PDF",effective_date,failed,,2009-12-11
+"SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT.PDF",expiration_date,failed,,2019-12-11
+"SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT.PDF",governing_law,failed,,California
+"SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT.PDF",renewal_term,failed,,successive 1 year
+TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement.pdf,parties,selected_4,"['Skype Communications, S.A.', 'Skype Technologies, S.A.', 'TOM Online (BVI) Limited', 'TOM Online Inc.', 'Tel-Online Limited']","['Skype Communications, S.A.', 'Skype Technologies, S.A.', 'TOM Online  limited', 'TOM Online Inc.', 'Tel Online Limited . Skype, Online BVI and the Company', 'Skype, Online BVI, the Company, Skype Holding and Tom Holding']"
+TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement.pdf,governing_law,selected_4,England and Wales,"England, United Kingdom; Wales, United Kingdom"
+BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT.PDF,parties,full,"['Blackstone / GSO Long-Short Credit Income Fund', 'Mellon Investor Services LLC']","['Blackstone / GSO Long-Short Credit Income Fund', 'Mellon Investor Services LLC operating with the service name BNY Mellon Shareowner Services']"
+BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT.PDF,expiration_date,full,,2014-01-26
+AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT.PDF,parties,full,"['Kathy Ireland, Inc.', 'The Sterling/Winters Co.', 'Diplomat Ambassador Eyewear Group']","['Kathy Ireland, Inc.', 'Kathy Ireland', 'The Sterling/Winters Co.', 'Diplomat Ambassador Eyewear Group']"
+AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT.PDF,effective_date,full,,1995-08-01
+HealthcentralCom_19991108_S-1A_EX-10.27_6623292_EX-10.27_Co-Branding Agreement.pdf,effective_date,full,,1999-09-01
+HealthcentralCom_19991108_S-1A_EX-10.27_6623292_EX-10.27_Co-Branding Agreement.pdf,expiration_date,full,,2001-09-01
+LEJUHOLDINGSLTD_03_12_2014-EX-10.34-INTERNET CHANNEL COOPERATION AGREEMENT.PDF,parties,full,"['Beijing Baidu Netcom Science and Technology Co., Ltd.', 'China Online Housing (Hong Kong) Co., Ltd.', 'Beijing Yisheng Leju Information Services Co., Ltd.']","['Beijing Baidu Netcom Science and Technology Co., Ltd.', 'China Online Housing  Co., Ltd.', 'Beijing Yisheng Leju Information Services Co., Ltd', 'Party A, Party B, Party C']"
+LEJUHOLDINGSLTD_03_12_2014-EX-10.34-INTERNET CHANNEL COOPERATION AGREEMENT.PDF,effective_date,full,,2010-04-29
+LEJUHOLDINGSLTD_03_12_2014-EX-10.34-INTERNET CHANNEL COOPERATION AGREEMENT.PDF,expiration_date,full,,2014-08-01
+LEJUHOLDINGSLTD_03_12_2014-EX-10.34-INTERNET CHANNEL COOPERATION AGREEMENT.PDF,renewal_term,full,one month prior to the expiration of this Agreement,
+AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement.PDF,renewal_term,selected_4,five (5) years,
+NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_New.pdf,effective_date,selected_4,1996-01-01,
+"FOUNDATIONMEDICINE,INC_02_02_2015-EX-10.2-Collaboration Agreement.PDF",governing_law,selected_4,,New York
+"NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR-.pdf",governing_law,full,California,
+"MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT.PDF",expiration_date,full,perpetual,
+"ROCKYMOUNTAINCHOCOLATEFACTORY,INC_12_23_2019-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF",expiration_date,selected_4,perpetual,
+PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement.pdf,expiration_date,full,,perpetual
+ZONDWINDSYSTEMPARTNERSLTDSERIES85-B_04_03_2006-EX-10-MANAGEMENT AND MAINTENANCE AGREEMENT.PDF,parties,full,"['Sagebrush', 'ToyoWest Management Inc.']","['Sagebrush', 'Sagebrush partners', 'ToyoWest Management Inc.']"
+UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement.pdf,expiration_date,full,,perpetual
+BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT.PDF,parties,full,"['Biopure Corporation', 'The Butler Company']","['Biopure Corporation', 'Agent']"
+TICKETSCOMINC_06_22_1999-EX-10.22-SPONSORSHIP AGREEMENT.PDF,parties,full,"['Tickets.com, Inc.', 'MP3.com, Inc.']","['Tickets.com Inc. ""Tickets""', 'MP3.com Inc. ""MP3.com""']"
+TICKETSCOMINC_06_22_1999-EX-10.22-SPONSORSHIP AGREEMENT.PDF,renewal_term,full,another year,
+"BLUEROCKRESIDENTIALGROWTHREIT,INC_06_01_2016-EX-1.1-AGENCY AGREEMENT.PDF",parties,selected_4,"['Bluerock Residential Growth REIT, Inc.', 'Compass Point Research & Trading, LLC']","['Bluerock Residential Growth REIT, Inc.', 'Bluerock Residential Holdings, L.P.', 'BRG Manager, LLC', 'Compass Point Research & Trading, LLC']"
+"BLUEROCKRESIDENTIALGROWTHREIT,INC_06_01_2016-EX-1.1-AGENCY AGREEMENT.PDF",effective_date,selected_4,,2016-05-25
+"DRIVENDELIVERIES,INC_05_22_2020-EX-10.4-CONSULTING AGREEMENT.PDF",parties,full,"['Driven Deliveries, Inc.', 'TruckThat LLC']","['Driven Deliveries, Inc', 'TruckThat LLC', 'Company and Consultant']"
+"DRIVENDELIVERIES,INC_05_22_2020-EX-10.4-CONSULTING AGREEMENT.PDF",expiration_date,full,2019-11-01,
+FulucaiProductionsLtd_20131223_10-Q_EX-10.9_8368347_EX-10.9_Content License Agreement.pdf,expiration_date,full,perpetual,
+FulucaiProductionsLtd_20131223_10-Q_EX-10.9_8368347_EX-10.9_Content License Agreement.pdf,renewal_term,full,,"perpetual, 11/15/2014"
+DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT.PDF,expiration_date,full,,perpetual
+VerizonAbsLlc_20200123_8-K_EX-10.4_11952335_EX-10.4_Service Agreement.pdf,parties,selected_4,"['VERIZON OWNER TRUST 2020-A', 'VERIZON ABS LLC', 'CELLCO PARTNERSHIP d/b/a VERIZON WIRELESS']","['VERIZON OWNER TRUST', 'VERIZON ABS LLC', 'Cellco Partnership d/b/a Verizon Wireless']"
+MSCIINC_02_28_2008-EX-10.10-.PDF,parties,full,"['Morgan Stanley & Co. Incorporated', 'MSCI Inc.']","['Morgan Stanley & Co. Incorporated', 'MSCI Inc.', 'MS and MSCI individually as ""Party"" and collectively as the ""Parties""']"
+MSCIINC_02_28_2008-EX-10.10-.PDF,expiration_date,full,perpetual,
+RandWorldwideInc_20010402_8-KA_EX-10.2_2102464_EX-10.2_Co-Branding Agreement.pdf,parties,full,"['Dassault Systemes', 'PlanetCAD Inc.']","['Dassault Systemes  and/or certain affiliates of Dassault Systems', 'PlanetCAD Inc.']"
+"VAXCYTE,INC_05_22_2020-EX-10.19-SUPPLY AGREEMENT.PDF",parties,selected_4,"['SutroVax, Inc.', 'Sutro Biopharma, Inc.']","['SutroVax, Inc.', 'Sutro Biopharma, Inc.', 'SutroVax and Sutro']"
+"VAXCYTE,INC_05_22_2020-EX-10.19-SUPPLY AGREEMENT.PDF",expiration_date,selected_4,,2021-07-31
+BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT.PDF,parties,selected_4,"['The Bon-Ton Stores, Inc.', 'its associated chapter 11 debtors in possession', 'GA Retail, Inc.', 'Tiger Capital Group, LLC', 'Wilmington Savings Fund Society, FSB']","['The Bon-Ton Stores, Inc. and its associated chapter 11 debtors inpossession', 'GA Retail, Inc.', 'Tiger Capital Group, LLC', 'Wilmington Savings Fund Society, FSB', 'Purchaser and Merchant']"
+BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT.PDF,expiration_date,selected_4,2018-08-31,
+CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement.pdf,parties,selected_4,"['Vyera Pharmaceuticals, LLC', 'CytoDyn Inc.']","['Vyera Pharmaceuticals, LLC', 'CytoDyn Inc.', 'CytoDyn and Vyera']"
+CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement.pdf,governing_law,selected_4,,New York
+PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.pdf,expiration_date,full,,2030-12-31
+PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.pdf,renewal_term,full,,perpetual
+CybergyHoldingsInc_20140520_10-Q_EX-10.27_8605784_EX-10.27_Affiliate Agreement.pdf,expiration_date,full,,2014-12-31
+EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement.pdf,effective_date,selected_4,,2019-09-02
+EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement.pdf,expiration_date,selected_4,,Perpetual
+Microgenics Corporation - Collaborative Development and Commercialization Agreement.PDF,expiration_date,selected_4,,perpetual
