@@ -1,0 +1,12 @@
+pandas
+numpy
+pdfplumber
+pymupdf
+pytesseract
+pillow
+pydantic
+ollama
+python-dateutil
+matplotlib
+streamlit
+pytest

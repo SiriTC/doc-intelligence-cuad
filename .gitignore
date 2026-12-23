@@ -1,0 +1,22 @@
+# Virtual environments and local secrets
+.venv/
+.env
+
+# Local dataset (CUAD v1 PDFs and annotations)
+data/
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Rebuildable OCR cache (run: python src/ocr.py)
+results/ocr/
+
+# Local archive of superseded experiment outputs
+archive/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
