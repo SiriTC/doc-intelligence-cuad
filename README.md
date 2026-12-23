@@ -4,6 +4,18 @@
 
 This project pulls six key fields out of commercial contract PDFs and returns them as structured JSON. It compares three ways of giving the contract to a language model: the PDF's own text, OCR text, and page images. Each version is scored against labelled data from the CUAD dataset.
 
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| **Model** | `qwen3.5:4b` (open-source, 4B parameters, vision + text), run locally with **Ollama** |
+| **Language** | Python 3.11 |
+| **Structured output** | Pydantic (JSON schema the model must follow) |
+| **PDF and OCR** | pdfplumber (text layer), PyMuPDF (page rendering), Tesseract + pytesseract (OCR) |
+| **Data and evaluation** | pandas, python-dateutil, difflib (fuzzy matching), bootstrap confidence intervals |
+| **Charts and demo** | matplotlib, Streamlit |
+| **Testing** | pytest |
+
 ## Variables (extracted fields)
 
 | Field | Meaning | Example |
